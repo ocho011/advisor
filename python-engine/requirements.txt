@@ -1,0 +1,26 @@
+# NLP & Text Processing
+difflib
+fuzzywuzzy==0.18.0
+python-Levenshtein==0.23.0
+
+# Image Processing
+opencv-python==4.9.0.80
+Pillow==10.2.0
+imagehash==4.3.1
+scikit-image==0.22.0
+
+# OCR
+pytesseract==0.3.10
+easyocr==1.7.0
+
+# Code Analysis
+ast-decompiler==0.7.0
+
+# Report Generation
+reportlab==4.0.9
+python-docx==1.1.0
+markdown==3.5.2
+
+# Utilities
+numpy==1.26.4
+requests==2.31.0
